@@ -9,6 +9,8 @@
 
 Aplicação full-stack de cardápio digital com autenticação JWT, dois perfis de acesso (admin e cliente), CRUD completo com upload de imagens e busca inteligente por nome ou ingrediente.
 
+> **[🚀 Ver Demo ao Vivo](https://stupendous-tapioca-d0024b.netlify.app/)**
+
 <p align="center">
   <img alt="Food Explorer Preview" src="./client/src/assets/images/foodexplorer.png" width="100%">
 </p>
