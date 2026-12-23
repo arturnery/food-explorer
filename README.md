@@ -10,6 +10,8 @@
 Aplicação full-stack de cardápio digital com autenticação JWT, dois perfis de acesso (admin e cliente), CRUD completo com upload de imagens e busca inteligente por nome ou ingrediente.
 
 > **[🚀 Ver Demo ao Vivo](https://foodexplorerrs.netlify.app/)**
+>
+> O back-end roda num plano gratuito que hiberna: o primeiro acesso pode demorar.
 
 <p align="center">
   <img alt="Food Explorer Preview" src="./client/src/assets/images/foodexplorer.png" width="100%">
@@ -203,6 +205,6 @@ npm run dev
 
 **Artur Nery** — Desenvolvedor Full Stack
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arturnery/)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/artur-matoso-nery-84a4971a9/)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:arturnery1997@gmail.com)
 [![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arturnery)
